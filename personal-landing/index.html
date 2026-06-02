@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Landing — Daniel Nardelli</title>
+  <meta name="description" content="Daniel Nardelli — perfil pessoal. Mora no Brasil. Contato e links.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="avatar">
+        <!-- Por padrão procura por `profile.jpg` na mesma pasta; se não existir usa placeholder -->
+        <img id="profile-img" src="profile.jpg" alt="Foto de perfil" onerror="this.onerror=null;this.src='https://via.placeholder.com/240'"/>
+      </div>
+      <h1 id="name">Daniel Nardelli</h1>
+      <h3 id="username">@nardelli_daniel</h3>
+      <p id="bio">Perfil público no Instagram — atualize a bio usando o botão Editar.</p>
+      <p id="location" class="location">Localização: Brasil</p>
+      <div class="stats">
+        <div class="stat-item">
+          <strong id="posts-count">0</strong>
+          <span>Publicações</span>
+        </div>
+        <div class="stat-item">
+          <strong id="followers-count">235</strong>
+          <span>Seguidores</span>
+        </div>
+        <div class="stat-item">
+          <strong id="following-count">247</strong>
+          <span>Seguindo</span>
+        </div>
+      </div>
+      <div class="links">
+        <a class="btn" id="ig-btn" href="https://www.instagram.com/nardelli_daniel" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="#contato">Contato</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>Sobre</h2>
+      <p id="about-text">Breve descrição sobre você — destaque habilidades, interesses ou serviços.</p>
+    </section>
+
+    <section id="services">
+      <h2>Serviços / Interesses</h2>
+      <ul id="services-list" class="services-list">
+        <li>Automodelismo / Colecionáveis</li>
+        <li>Fotografia</li>
+        <li>Conteúdo e redes sociais</li>
+      </ul>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <ul>
+        <li><a id="link-website" href="#">Website / Portfolio (opcional)</a></li>
+        <li><a id="link-other" href="#">Outros links</a></li>
+      </ul>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <ul>
+        <li>Email: <a id="email-link" href="mailto:seu@email.com">seu@email.com</a></li>
+        <li>Instagram: <a id="ig-link" href="https://www.instagram.com/nardelli_daniel" target="_blank" rel="noopener">@nardelli_daniel</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Feito com ♥ — atualize o conteúdo conforme necessário.</p>
+    </footer>
+
+    <button id="edit-btn" title="Editar conteúdo">✎ Editar</button>
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>

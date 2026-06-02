@@ -1,0 +1,23 @@
+:root{--bg:#f6f7fb;--card:#fff;--accent:#111827;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:Inter,Arial,Helvetica,sans-serif}
+.personal-root{max-width:980px;margin:28px auto;padding:18px}
+.pl-hero{display:flex;gap:20px;background:var(--card);padding:22px;border-radius:12px;align-items:center;box-shadow:0 8px 20px rgba(2,6,23,0.06)}
+.pl-avatar img{width:160px;height:160px;object-fit:cover;border-radius:50%;border:6px solid #fff}
+.pl-headline h1{margin:0;font-size:26px}
+.pl-username{color:var(--muted);margin:6px 0}
+.pl-bio{color:var(--muted);max-width:640px}
+.pl-location{color:var(--muted);margin-top:6px}
+.pl-stats{display:flex;gap:24px;margin-top:12px}
+.pl-stat{text-align:center}
+.pl-stat strong{display:block;font-size:18px}
+.pl-stat span{color:var(--muted);font-size:13px}
+.pl-actions{margin-top:12px}
+.pl-btn{display:inline-block;padding:10px 14px;background:var(--accent);color:#fff;border-radius:10px;text-decoration:none;margin-right:8px}
+.pl-btn.pl-edit{background:#6b7280}
+.pl-about,.pl-services{background:var(--card);padding:18px;border-radius:10px;margin-top:18px}
+.pl-services ul{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.pl-services li{background:#f3f4f6;padding:8px 12px;border-radius:999px}
+.pl-footer{text-align:center;color:var(--muted);margin-top:18px}
+
+@media (max-width:640px){.pl-hero{flex-direction:column;align-items:center}.pl-avatar img{width:120px;height:120px}}
